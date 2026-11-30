@@ -319,9 +319,9 @@ classDiagram
 | Layer | Details |
 | --- | --- |
 | **SQLite** (`alpatack.db`, version 6) | Tables: `users`, `player`, `category_exp`, `quests`, `rewards`, `achievements`, plus a `quest_steps` table that is created by the schema but not yet used by the app code |
-| **SharedPreferences** | `alpatack_settings` (per-user notification toggle and permission-asked flag), `alpatack_quotes` (recent-quote history) |
+| **SharedPreferences** | `alpatack_settings` , `alpatack_quotes` |
 | **Internal storage** | `avatar_<userId>.png` for the chosen profile photo |
-| **Passwords** | Stored as SHA-256 hashes (unsalted), never in plain text |
+| **Passwords** | Stored as SHA-256 hashes, never in plain text |
 
 <details>
 <summary><b>📁 Full project tree</b></summary>

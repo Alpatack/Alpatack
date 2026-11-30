@@ -439,54 +439,6 @@ classDiagram
 
 </details>
 
-<details>
-<summary><b>🧩 OOP concepts in the codebase</b></summary>
-
-<table>
-  <thead>
-    <tr>
-      <th>Concept</th>
-      <th>Where</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><b>Abstraction</b></td>
-      <td><code>Quest</code> is abstract and declares <code>calculateExp()</code></td>
-    </tr>
-    <tr>
-      <td><b>Inheritance</b></td>
-      <td><code>CustomQuest</code> and <code>PredefinedQuest</code> extend <code>Quest</code>; <code>AlpatackDB</code> extends <code>SQLiteOpenHelper</code></td>
-    </tr>
-    <tr>
-      <td><b>Polymorphism</b></td>
-      <td>Each quest subclass overrides <code>calculateExp()</code>; <code>QuestManager</code> treats them all as <code>Quest</code></td>
-    </tr>
-    <tr>
-      <td><b>Encapsulation</b></td>
-      <td>Private fields with getters and setters across the model classes</td>
-    </tr>
-    <tr>
-      <td><b>Enumeration</b></td>
-      <td><code>Category</code> maps each stat to its array index and label</td>
-    </tr>
-    <tr>
-      <td><b>Composition</b></td>
-      <td><code>QuestManager</code> holds the lists of quests, rewards, and achievements; <code>AppState</code> owns <code>Player</code> and <code>QuestManager</code></td>
-    </tr>
-    <tr>
-      <td><b>Interface / observer</b></td>
-      <td><code>EventListener</code> lets <code>QuestManager</code> report events to <code>AppState</code>, which forwards them to <code>NotificationHelper</code></td>
-    </tr>
-    <tr>
-      <td><b>Overloading</b></td>
-      <td>Overloaded <code>Player</code> constructors (new vs. returning user) and <code>getCategory*</code> methods (by index or by <code>Category</code>)</td>
-    </tr>
-  </tbody>
-</table>
-
-</details>
-
 
 
 ### 🧰 Tech Stack and Dependencies

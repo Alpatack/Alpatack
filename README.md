@@ -296,7 +296,7 @@ classDiagram
 | --- | --- | --- |
 | `model` | `Player`, `QuestManager`, `Quest`, `CustomQuest`, `PredefinedQuest`, `Reward`, `Achievement`, `Category`, `EventListener` | Game rules: EXP and level math, quest completion, coin spending, achievement checks |
 | `data` | `AppState`, `AlpatackDB`, `NotificationHelper`, `ReminderWorker` | Accounts, daily rollover, check-in and streaks, SQLite persistence, scheduled and instant notifications |
-| `ui` | 10 activities, 5 tab fragments, helpers | Screens and navigation (see below) |
+| `ui` | 10 activities, 5 tab fragments, helpers | Screens and navigation |
 
 ### Screens
 

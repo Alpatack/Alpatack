@@ -19,7 +19,7 @@
   <a href="#-screenshots">Screenshots</a> ·
   <a href="#-overview">Overview</a> ·
   <a href="#-key-features">Features</a> ·
-  <a href="#uml-design">UML-Design</a> ·
+  <a href="#-uml-design">UML-Design</a> ·
   <a href="#-getting-started">Getting Started</a> ·
   <a href="#-contributors">Credits</a>
 </p>
@@ -144,7 +144,7 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 
 ---
 
-## 🏗️ UML Design
+## 📐 UML Design
 
 ```mermaid
 classDiagram

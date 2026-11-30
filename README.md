@@ -487,7 +487,7 @@ classDiagram
 
 ---
 
-## 🚀 Getting Started
+## ᯓ➤ Getting Started
 
 > 📲 **Want to install the app directly?** Download the pre-built APK from the [**v1.0.0 Release**](https://github.com/Alpatack/Alpatack/releases/tag/v1.0.0).
 
@@ -542,7 +542,7 @@ cd Alpatack
 
 ---
 
-## 👥 Contributors
+## ✧˖° Contributors
 
 ### Team
 

@@ -91,15 +91,26 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 
 ---
 
-## OOP Principles
+## ┊ OOP Concepts Demonstrated
 
-| Principle | Description | Application in AlpatackQuest |
-|---|---|---|
-| **Encapsulation** | Protects data through private fields and controlled access using public methods. | Applied in classes such as `Player`, `Quest`, `Achievement`, and `Reward`. |
-| **Inheritance** | Allows classes to reuse properties and methods from another class. | `PredefinedQuest` and `CustomQuest` inherit from `Quest`. |
-| **Polymorphism** | Allows different quest types to have their own behaviors. | Different quest types can implement inherited methods according to their needs. |
-| **Abstraction** | Hides unnecessary details and provides a common structure. | The `Quest` class provides a common structure for different quest types. |
+AlpatackQuest applies the four fundamental principles of Object-Oriented Programming (OOP) through its quest management, player progression, and data management features.
 
+- **Encapsulation:** The application uses private fields in classes such as `Player`, `Quest`, `Achievement`, and `Reward` to protect their internal data. Public methods, including getters, setters, and other operations, provide controlled access to these values. For example, the player's level, EXP, and coins are managed through the `Player` class.
+  
+- **Inheritance:** The `PredefinedQuest` and `CustomQuest` classes inherit common attributes and behaviors from the `Quest` class. This allows both quest types to share common quest information while maintaining their own specific properties. The `AlpatackDB` class also extends Android's `SQLiteOpenHelper` to handle local database operations.
+  
+- **Polymorphism:** The quest system demonstrates polymorphism through method overriding. `PredefinedQuest` and `CustomQuest` provide their own implementations of `calculateExp()` and `displayInfo()`. This allows the application to handle different quest types through the common `Quest` parent class while producing different EXP calculations and quest information.
+  
+- **Abstraction:** The `Quest` class serves as an abstract parent class that defines the common structure and behavior of quests. It declares `calculateExp()` as an abstract method, requiring its subclasses to provide their own EXP calculation. This allows the application to focus on the general concept of a quest without depending on the specific implementation of each quest type.
+
+### ┊ How OOP Connects to AlpatackQuest
+
+| OOP Concept   | Application                                                                                       |
+| ------------- | ------------------------------------------------------------------------------------------------- |
+| Encapsulation | Protects player information, quest details, achievements, and rewards.                            |
+| Inheritance   | Allows predefined and custom quests to share the structure of the `Quest` class.                  |
+| Polymorphism  | Allows different quest types to calculate EXP and display information differently.                |
+| Abstraction   | Provides a common quest structure while requiring specific EXP calculations from each quest type. |
 ---
 
 ## ⚙️ Core Mechanics

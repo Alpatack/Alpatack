@@ -58,8 +58,7 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 
 ## ✨ Key Features
 
-### 🦙 Alpaca Avatar &amp; Home Dashboard
-- Pick one of **five alpaca avatars** or upload a photo from your gallery (stored privately per account).
+### 🦙 Home Dashboard
 - The Home screen shows your name, `LVL`, total XP, an XP bar toward the next level, and a progress bar for each of the five stats.
 - A **daily motivational quote** rotates from a pool of 10, with no repeats inside a 7-day window.
 
@@ -88,6 +87,7 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 ### 🔔 Reminders &amp; Account
 - Local notifications: a morning quest drop, an evening streak warning, and a weekly "balance your stats" nudge. There are also instant alerts when an achievement unlocks or a reward becomes affordable.
 - Sign up, log in, edit your profile and contact details, change your password, toggle notifications, or delete your account and all its data.
+- Pick one of **five alpaca avatars** or upload a photo from your gallery (stored privately per account).
 
 ---
 

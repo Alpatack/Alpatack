@@ -26,7 +26,7 @@
 
 ---
 
-## 📸 Screenshots
+## [°◉] Screenshots
 
 <table>
   <tr>
@@ -39,7 +39,7 @@
 
 ---
 
-## 🌱 Overview
+## .☘︎ ݁˖ Overview
 
 > Consistency beats intensity. Small, balanced wins every day are what actually change a person.
 
@@ -56,7 +56,7 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 
 ---
 
-## ✨ Key Features
+## ✧˖° Key Features
 
 ### 🦙 Home Dashboard
 - The Home screen shows your name, `LVL`, total XP, an XP bar toward the next level, and a progress bar for each of the five stats.
@@ -144,7 +144,7 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 
 ---
 
-## 📐 UML Design
+## 🗁 UML Design
 
 ```mermaid
 classDiagram

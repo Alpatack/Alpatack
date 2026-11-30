@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="#screenshots">Screenshots</a> ·
+  <a href="#-screenshots">Screenshots</a> ·
   <a href="#-overview">Overview</a> ·
   <a href="#-key-features">Features</a> ·
   <a href="#-uml-design">UML-Design</a> ·

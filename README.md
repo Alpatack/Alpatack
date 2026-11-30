@@ -93,10 +93,11 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 
 ## OOP Principles
 
-| **Encapsulation** | Protects the app's data through private fields and controlled access using public methods. This is applied in classes such as `Player`, `Quest`, `Achievement`, and `Reward`. |
-| **Inheritance** | Allows classes to reuse properties and methods from another class. `PredefinedQuest` and `CustomQuest` inherit from the `Quest` class. |
-| **Polymorphism** | Allows different quest types to have their own behaviors through their inherited methods. |
-| **Abstraction** | Hides unnecessary implementation details and provides a common structure for different types of quests through the `Quest` class. |
+| --- | --- |
+| Encapsulation | Protects the app's data through private fields and controlled access using public methods. This is applied in classes such as `Player`, `Quest`, `Achievement`, and `Reward`. |
+| Inheritance | Allows classes to reuse properties and methods from another class. `PredefinedQuest` and `CustomQuest` inherit from the `Quest` class. |
+| Polymorphism | Allows different quest types to have their own behaviors through their inherited methods. |
+| Abstraction | Hides unnecessary implementation details and provides a common structure for different types of quests through the `Quest` class. |
 
 ---
 

@@ -91,7 +91,7 @@ Most habit trackers fail the same way: they start as a clean checklist and end a
 
 ---
 
-## ┊ OOP Concepts Demonstrated
+## OOP Concepts Demonstrated
 
 AlpatackQuest applies the four fundamental principles of Object-Oriented Programming (OOP) through its quest management, player progression, and data management features.
 
@@ -103,7 +103,7 @@ AlpatackQuest applies the four fundamental principles of Object-Oriented Program
   
 - **Abstraction:** The `Quest` class serves as an abstract parent class that defines the common structure and behavior of quests. It declares `calculateExp()` as an abstract method, requiring its subclasses to provide their own EXP calculation. This allows the application to focus on the general concept of a quest without depending on the specific implementation of each quest type.
 
-### ┊ How OOP Connects to AlpatackQuest
+### How OOP Connects to AlpatackQuest
 
 | OOP Concept   | Application                                                                                       |
 | ------------- | ------------------------------------------------------------------------------------------------- |

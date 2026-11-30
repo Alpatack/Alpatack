@@ -531,8 +531,14 @@ cd Alpatack
 ### 4. First launch
 
 1. Tap **Sign up** to create a local account (no server is involved—everything is stored on the device).
-2. You land on **Home** with level 1, 0 coins, and 5 fresh daily quests.
-3. Complete 3 quests to trigger your first check-in and start a streak.
+2. Choose one of the **five alpaca avatars** (or upload a photo from your gallery later in profile settings).
+3. You land on **Home** with level 1, 0 coins, and 5 fresh daily quests.
+4. Complete 3 quests to trigger your first check-in and start a streak.
+
+<p align="center">
+  <img src="assets/alpaca.jpg" width="240" alt="Choose an alpaca avatar"><br>
+  <sub><b>Choose your alpaca avatar</b></sub>
+</p>
 
 ---
 

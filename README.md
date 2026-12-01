@@ -144,7 +144,7 @@ AlpatackQuest applies the four fundamental principles of Object-Oriented Program
 | **Achievement lifecycle** | `locked` → `unlocked` (requirement met) → `claimed` (coins awarded once) |
 | **Reward redemption** | Allowed when `coins ≥ cost`. The cost is deducted and `timesRedeemed` increases |
 
-<details>
+
 <summary><b>🏅 Achievement list</b></summary>
 
 | Badge | Requirement | Coins on claim |
@@ -162,7 +162,7 @@ AlpatackQuest applies the four fundamental principles of Object-Oriented Program
 | Steady Herd Leader | Reach level 75 | 350 |
 | Grand Alpha Alpaca | Reach level 100 | 500 |
 
-</details>
+
 
 ---
 
@@ -345,7 +345,6 @@ classDiagram
 | **Internal storage** | `avatar_<userId>.png` for the chosen profile photo |
 | **Passwords** | Stored as SHA-256 hashes, never in plain text |
 
-<details>
 <summary><b>📁 Full project tree</b></summary>
 
 ```text
@@ -397,9 +396,7 @@ classDiagram
             └── values/
 ```
 
-</details>
 
-<details>
 <summary><b>🖼️ XML layouts by screen</b></summary>
 
 <table>
@@ -437,7 +434,7 @@ classDiagram
   </tbody>
 </table>
 
-</details>
+
 
 
 
